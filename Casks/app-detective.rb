@@ -1,6 +1,6 @@
 cask "app-detective" do
-  version "1.6.1"
-  sha256 "601a84ad2e69916f5abf0b8d47e840a9dca43c6e3045efb1908eaea595c7aa14"
+  version "1.6.2"
+  sha256 "6a0afbed49adbe1159f14cf2ee4711b4ec286de5b60aebfb52900272ba384900"
 
   url "https://github.com/hewigovens/app-detective/releases/download/#{version}/AppDetective-#{version}.zip"
   name "App Detective"
