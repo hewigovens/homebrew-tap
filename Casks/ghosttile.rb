@@ -1,6 +1,6 @@
 cask "ghosttile" do
-  version "2.0.10,27"
-  sha256 "72e9ce8fe40859f9f6b1d91ef63b97c7ef5a8cdb4dac75993970b0867af293c8"
+  version "2.0.11,28"
+  sha256 "e20b3dbc928d4a7ea78264fb7e8dd7b5bc975af8b15b705b7ddf1849cd19aa85"
 
   url "https://github.com/hewigovens/ghosttile-cli/releases/download/v#{version.csv.first}/GhostTile-#{version.csv.first}.zip"
   name "GhostTile"
