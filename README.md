@@ -23,3 +23,12 @@ Or
 ```bash
 brew install --cask hewigovens/tap/miso
 ```
+
+## Control Room
+
+Install the daemon on the Mac that hosts your sessions. Install the app on an Apple silicon Mac running macOS 26 or later to connect to a host.
+
+```bash
+brew install hewigovens/tap/control-room
+brew install --cask hewigovens/tap/control-room-app
+```
