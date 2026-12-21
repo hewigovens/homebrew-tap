@@ -1,6 +1,6 @@
 cask "remote-launcher" do
-  version "0.1.7"
-  sha256 "387cf9040a2976bf0e8740af2d48135ce128c92360e57a4458f33429a83e78f4"
+  version "0.1.8"
+  sha256 "1ae47f735ffa3dcc2695897b3c4a85266ca688bbee12d9fe7b81f213b90fa80a"
 
   url "https://github.com/hewigovens/remote-launcher/releases/download/v#{version}/RemoteLauncher-#{version}-macos-arm64.zip"
   name "Remote Launcher"
