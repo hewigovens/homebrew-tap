@@ -1,6 +1,6 @@
 cask "control-room-app" do
-  version "0.1.0"
-  sha256 "4c607810d7476533f339fa232de22c01663694484afe4c82692e0b85d297eb31"
+  version "0.1.1"
+  sha256 "3e890249d4664d5be90391f4e1ac406939316e5cf2e1e108e95759cc8bdf3893"
 
   url "https://github.com/hewigovens/homebrew-tap/releases/download/control-room-v#{version}/ControlRoom-#{version}.zip"
   name "Control Room"
