@@ -1,6 +1,6 @@
 cask "staged-launcher" do
-  version "1.0.3"
-  sha256 "a21b0602cf2f3b910a9ef9b3192cdedb5ee8d2cc44b1ded1e30dac30b1d444b0"
+  version "1.0.4"
+  sha256 "a98c8bd83ee1d21953addd73e10756595160a5172a0ad39c87136cf804b98ee7"
 
   url "https://github.com/hewigovens/StagedLauncher/releases/download/#{version}/Staged.Launcher.zip"
   name "Staged Launcher"
